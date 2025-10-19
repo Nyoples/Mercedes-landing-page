@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mercedes — Elegance in Motion</title>
+  <meta name="description" content="Mercedes — Luxury, innovation and performance. Discover the new models, features and offers." />
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg" alt="Mercedes logo" />
+        <h1>Mercedes</h1>
+      </div>
+
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#models">Models</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a class="btn" href="#configurator">Build Yours</a>
+        <a class="btn primary" href="#dealer">Find a Dealer</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner hero-left">
+        <div style="display:flex; gap:10px; align-items:center;">
+          <span class="badge">Since 1926</span>
+          <span class="muted">Innovation & Luxury</span>
+        </div>
+
+        <h2>Elegance in motion — the new Mercedes lineup</h2>
+        <p>Precision engineering, unmistakable design, and advanced intelligence converge to give you a driving experience that is adventurous, composed, and distinctly Mercedes.</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="#models">View Models</a>
+          <a class="btn" href="#features">Explore Technology</a>
+        </div>
+
+        <div class="highlights">
+          <div class="cards">
+            <article class="card">
+              <div class="num">420</div>
+              <div>
+                <h4>Horsepower Options</h4>
+                <p>Powertrains ranging from efficient to track-capable — engineered for every journey.</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="num">+350</div>
+              <div>
+                <h4>Dealer Locations</h4>
+                <p>Find authorized dealers and service centers near you — global support network.</p>
+              </div>
+            </article>
+            <article class="card">
+              <div class="num">5yr</div>
+              <div>
+                <h4>Warranty & Care</h4>
+                <p>Comprehensive maintenance packages and extended warranty options for peace of mind.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img class="cover" src="M1.avif" alt="Mercedes car on the road" />
+      </div>
+    </section>
+
+    <section id="models" class="models">
+      <h2>Featured Models</h2>
+      <div class="models-grid">
+        <article class="model" style="background-image:url('Amg\ Gt.avif');">
+          <div class="overlay">
+            <div class="meta">
+              <div>
+                <h3>AMG GT</h3>
+                <p>Sports performance — uncompromising dynamics.</p>
+              </div>
+              <a class="btn" href="#amg">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" style="background-image:url('GLS.avif');">
+          <div class="overlay">
+            <div class="meta">
+              <div>
+                <h3>GLS</h3>
+                <p>Luxury SUV — space, comfort and technology.</p>
+              </div>
+              <a class="btn" href="#gls">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" style="background-image:url('S\ class.avif');">
+          <div class="overlay">
+            <div class="meta">
+              <div>
+                <h3>S-Class</h3>
+                <p>Flagship sedan — innovation and serenity.</p>
+              </div>
+              <a class="btn" href="#sclass">Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="model" style="background-image:url('EQ.avif');">
+          <div class="overlay">
+            <div class="meta">
+              <div>
+                <h3>EQ Series</h3>
+                <p>Electric mobility — quiet power and sustainable engineering.</p>
+              </div>
+              <a class="btn" href="#eq">Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div>
+        <strong>Ready to experience Mercedes?</strong>
+        <span>Book a test drive or build your custom configuration online.</span>
+      </div>
+      <div>
+        <a class="btn primary" href="#testdrive">Book Test Drive</a>
+        <a class="btn" href="#configurator">Start Configurator</a>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Mercedes</strong>
+        <div>© <span id="year"></span> Mercedes-Benz. All rights reserved.</div>
+      </div>
+      <nav>
+        <a href="#">Privacy</a> ·
+        <a href="#">Terms</a> ·
+        <a href="#">Contact</a>
+      </nav>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>

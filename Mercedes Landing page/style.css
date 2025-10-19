@@ -1,0 +1,165 @@
+:root {
+  --bg: #0f1113;
+  --muted: #a6adb3;
+  --primary: #e6e7e8;
+  --glass: rgba(255,255,255,0.04);
+  --max-width: 1200px;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: #020221;
+  color: var(--primary);
+  line-height: 1.5;
+}
+.container {
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Navbar */
+header {
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand img { width: 48px; }
+.brand h1 { font-size: 1rem; }
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+.btn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn.primary {
+  background: white;
+  color: black;
+}
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  gap: 20px;
+  padding: 50px 0;
+}
+.hero h2 {
+  font-size: 2rem;
+}
+.hero p {
+  color: var(--muted);
+}
+.hero-media img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Highlights */
+.cards {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+.card {
+  background: var(--glass);
+  border-radius: 8px;
+  padding: 14px;
+  display: flex;
+  gap: 10px;
+}
+.num {
+  background: rgba(255,255,255,0.05);
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Models */
+.models-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 20px;
+}
+.model {
+  height: 200px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.overlay {
+  background: rgba(0,0,0,0.5);
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+}
+.model h3 {
+  margin: 0;
+}
+.model p {
+  margin: 4px 0;
+  color: var(--muted);
+}
+
+/* CTA band */
+.cta-band {
+  margin-top: 40px;
+  background: var(--glass);
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  color: var(--muted);
+}
+footer nav a {
+  color: var(--muted);
+  margin-left: 5px;
+}
